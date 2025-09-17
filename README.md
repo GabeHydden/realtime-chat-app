@@ -2,6 +2,11 @@
 
 A full-stack real-time chat application built with React, Node.js, TypeScript, and WebSockets.
 
+
+## High level Diagram
+<img width="363" height="185" alt="diagram" src="https://github.com/user-attachments/assets/f8aa1269-38c5-46eb-ad2a-027e84a6560f" />
+
+
 ## Features
 
 ### Core Features
@@ -72,7 +77,7 @@ cp frontend/.env.example frontend/.env
 npm run dev
 
 # Frontend (from frontend directory)
-npm start
+npm run dev
 ```
 
 #### Using Docker
@@ -112,6 +117,12 @@ npm test
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
+
+
+## Documentation
+You can find the developer documentation [here](./docs/dev%20docs/index.md)
+
+Sequence diagrams can be found [here](./docs/user%20docs/index.md)
 
 ## License
 
